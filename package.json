@@ -1,0 +1,33 @@
+{
+  "author": "Ding Xiang",
+  "bin": {
+    "agent-ready": "bin/agent-ready.js"
+  },
+  "description": "Zero-server, build-time agent-readability check & markdown generation for static sites.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "llms.txt",
+    "ai-agents",
+    "markdown",
+    "static-site",
+    "astro",
+    "cloudflare-pages",
+    "seo"
+  ],
+  "license": "MIT",
+  "name": "agent-ready",
+  "scripts": {
+    "test": "node --test test/cli.test.js"
+  },
+  "type": "commonjs",
+  "version": "0.1.0"
+}
